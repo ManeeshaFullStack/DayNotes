@@ -119,6 +119,9 @@ Built using **Spring Boot, JSP, Bootstrap, and MySQL**, this project demonstrate
 - Run → Spring Boot App
 - Open browser:
 - http://localhost:8080/
+- <img width="1908" height="945" alt="image" src="https://github.com/user-attachments/assets/ace85da7-71ec-45c5-aa3f-bf4d2f0ec49f" />
+- <img width="1907" height="903" alt="image" src="https://github.com/user-attachments/assets/12ed7c55-6ef8-4dd8-8ed5-ab41e4ec38c4" />
+
 
 ## 🧪 Validation & Error Handling
 - Spring MVC form validation
