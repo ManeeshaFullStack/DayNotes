@@ -90,14 +90,6 @@ Built using **Spring Boot, JSP, Bootstrap, and MySQL**, this project demonstrate
 ---
 
 ## 🏗️ Project Architecture (MVC)
-Controller Layer
-↓
-Service Layer
-↓
-Repository Layer
-↓
-Database (MySQL)
-
 - **Controller** → Handles HTTP requests
 - **Service** → Business logic
 - **Repository** → Database operations
@@ -108,39 +100,39 @@ Database (MySQL)
 ## ⚙️ How to Run the Project Locally
 
 ### 1️⃣ Clone the Repository
-git clone https://github.com/ManeeshaFullStack/DayNotes.git
+- git clone https://github.com/ManeeshaFullStack/DayNotes.git
 
 
  **Import into STS**
-Open Spring Tool Suite
-File → Import → Existing Maven Project
-Select the project folder
+- Open Spring Tool Suite
+- File → Import → Existing Maven Project
+- Select the project folder
 
 **Configure Database**
-Update application.properties:
-spring.datasource.url=jdbc:mysql://localhost:3306/daynotes
-spring.datasource.username=root
-spring.datasource.password=your_password
-spring.jpa.hibernate.ddl-auto=update
+- Update application.properties:
+- spring.datasource.url=jdbc:mysql://localhost:3306/daynotes
+- spring.datasource.username=root
+- spring.datasource.password=your_password
+- spring.jpa.hibernate.ddl-auto=update
 
 **Run the Application**
-Run → Spring Boot App
-Open browser:
-http://localhost:8080/
+- Run → Spring Boot App
+- Open browser:
+- http://localhost:8080/
 
 ## 🧪 Validation & Error Handling
-Spring MVC form validation
-Proper HTTP method mappings
-Graceful error handling
-Session validation before accessing secured pages
+- Spring MVC form validation
+- Proper HTTP method mappings
+- Graceful error handling
+- Session validation before accessing secured pages
 
 ## 👩‍💻 Developer
-**Sangam Maneesha**  
-🎓 BCA Graduate (IGNOU)  
-💻 Aspiring Java Full Stack Developer  
+- **Sangam Maneesha**  
+- 🎓 BCA Graduate (IGNOU)  
+- 💻 Aspiring Java Full Stack Developer  
 
-🌱 **Skills Used in This Project:**  
-Java, Spring Boot, Spring MVC, JPA/Hibernate, JSP, JSTL, Bootstrap, HTML5, CSS3, MySQL  
+- 🌱 **Skills Used in This Project:**  
+- Java, Spring Boot, Spring MVC, JPA/Hibernate, JSP, JSTL, Bootstrap, HTML5, CSS3, MySQL  
 
-📌 This project is part of my professional portfolio
+- 📌 This project is part of my professional portfolio
 
