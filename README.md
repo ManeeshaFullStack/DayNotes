@@ -132,7 +132,7 @@ Built using **Spring Boot, JSP, Bootstrap, and MySQL**, this project demonstrate
 - 💻 Aspiring Java Full Stack Developer  
 
 - 🌱 **Skills Used in This Project:**  
-- Java, Spring Boot, Spring MVC, JPA/Hibernate, JSP, JSTL, Bootstrap, HTML5, CSS3, MySQL  
+ Java, Spring Boot, Spring MVC, JPA/Hibernate, JSP, JSTL, Bootstrap, HTML5, CSS3, MySQL  
 
 - 📌 This project is part of my professional portfolio
 
